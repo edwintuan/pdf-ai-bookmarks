@@ -13,7 +13,7 @@ async function startup({ id, version, rootURI }) {
 
     // Register preferences pane
     Zotero.PreferencePanes.register({
-        pluginID: 'pdf-ai-bookmarks@antigravity.com',
+        pluginID: 'pdf-ai-bookmarks@edwintuan.com',
         src: rootURI + 'preferences.xhtml',
         scripts: [rootURI + 'preferences.js']
     });
